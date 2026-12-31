@@ -51,3 +51,4 @@ compatibility_flags = []
 [[kv_namespaces]]
 binding = "KV"
 id = "fbf7dcbec70e4ed8837b31deb373b620"
+# Trigger Workers Builds deployment
